@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Privacy Policy — Zoriki Local AI Studio</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #030305;
+      color: #e8e8ec;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 32px 24px;
+    }
+    h1 { 
+      font-size: 28px; 
+      color: #ffffff; 
+      margin: 0 0 8px; 
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    h2 { 
+      font-size: 18px; 
+      color: #ffffff; 
+      margin: 32px 0 12px; 
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      padding-bottom: 8px;
+    }
+    p, li { 
+      color: #9999a0; 
+      margin-bottom: 16px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .meta { 
+      font-size: 13px; 
+      color: #707078; 
+      margin-bottom: 32px; 
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 600;
+    }
+    a { 
+      color: #ffffff; 
+      text-decoration: none;
+      font-weight: 500;
+    }
+    ul { 
+      padding-left: 24px; 
+      margin-bottom: 24px;
+    }
+    strong { 
+      color: #ffffff; 
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Zoriki Local AI Studio · Effective date: May 21, 2026</p>
+
+    <p>This Privacy Policy describes how <strong>Zoriki Local AI Studio</strong> (“the App,” “we,” “us”) handles information when you use our Android application. The App is designed to run artificial intelligence <strong>on your device</strong> with minimal data leaving your phone.</p>
+
+    <h2>1. Summary</h2>
+    <ul>
+      <li><strong>Chat, voice, and documents</strong> are processed locally when you use offline models.</li>
+      <li><strong>Optional tools</strong> (weather, web search, stocks, currency, navigation) may send only the data needed for that request to third-party services when you trigger them. This data is processed <strong>ephemerally</strong> (in real-time) and is never retained on our servers.</li>
+      <li>We do <strong>not</strong> operate a cloud account, require logins, or sell your personal data.</li>
+    </ul>
+
+    <h2>2. Information stored on your device</h2>
+    <p>The App may store the following locally on your phone:</p>
+    <ul>
+      <li>Chat history and conversation summaries (SQLite database)</li>
+      <li>Optional long-term memories you ask the agent to save</li>
+      <li>Downloaded AI model files. The App downloads the following models from Hugging Face (huggingface.co):
+        <ul>
+          <li>Gemma-4 2B and Gemma-4 4B (by Google)</li>
+          <li>Qwen 2.5 1.5B (by Alibaba)</li>
+          <li>Phi-4 Mini (by Microsoft)</li>
+          <li>Whisper (by OpenAI)</li>
+        </ul>
+      </li>
+      <li>App preferences (permissions toggles, selected model, GPU setting)</li>
+      <li>Generated website builder projects</li>
+    </ul>
+    <p>This data remains on your device unless you uninstall the App, clear app storage, or delete content inside the App.</p>
+
+    <h2>3. Information processed locally</h2>
+    <p>When you use on-device models, your prompts, attachments, and voice recordings used for transcription are processed in local memory. We do not receive copies of that content on our servers because we do not provide backend chat hosting for core AI features.</p>
+
+    <h2>4. Optional network features</h2>
+    <p>If you use agent tools that require the internet, limited data may be transmitted, for example:</p>
+    <ul>
+      <li>Search queries to public search APIs</li>
+      <li>City names or coordinates for weather</li>
+      <li>Stock symbols or currency conversion parameters</li>
+      <li>Destination text for map/navigation links</li>
+      <li>Model downloads from Hugging Face (huggingface.co) when you install or switch models</li>
+    </ul>
+    <p>These requests are processed <strong>ephemerally</strong>. This means the third-party API receives the data (like your approximate location or search query) only long enough to return an answer, and we do not store this data on any backend servers. Those third parties have their own privacy policies. We encourage you to review them if you rely on these features.</p>
+
+    <h2>5. Device permissions</h2>
+    <p>The App may request:</p>
+    <ul>
+      <li><strong>Microphone</strong> — voice input and transcription</li>
+      <li><strong>Calendar / Contacts / Location</strong> — only if you enable the related agent capabilities</li>
+      <li><strong>Storage / document picker</strong> — when you attach files for analysis</li>
+      <li><strong>Internet</strong> — downloads and optional tools described above</li>
+    </ul>
+    <p>You can deny or revoke permissions in Android system settings at any time.</p>
+
+    <h2>6. Clipboard</h2>
+    <p>If you enable clipboard reading, the App accesses clipboard text only when you request it through the agent. We do not continuously monitor the clipboard in the background.</p>
+
+    <h2>7. Children</h2>
+    <p>The App is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+    <h2>8. Security</h2>
+    <p>We use reasonable measures within the App design (local processing, user-controlled permissions). No method of storage or transmission is 100% secure; you are responsible for securing your device.</p>
+
+    <h2>9. Your choices and Data Deletion</h2>
+    <ul>
+      <li>Disable optional permissions and agent tools in settings</li>
+      <li>Delete chats, memories, or downloaded models inside the App</li>
+      <li>Clear all App data via Android Settings → Apps → Zoriki Local AI Studio → Storage</li>
+    </ul>
+    <p>Because the App does not support user accounts and all data is stored locally on your device, there is no remote account deletion process. You can permanently delete all your data simply by uninstalling the App.</p>
+
+    <h2>10. Changes</h2>
+    <p>We may update this policy. The effective date at the top will change when we do. Continued use after an update means you accept the revised policy.</p>
+
+    <h2>11. Contact</h2>
+    <p>For privacy questions about Zoriki Local AI Studio, contact the developer at <a href="mailto:zernoxi6@gmail.com">zernoxi6@gmail.com</a>.</p>
+  </div>
+</body>
+</html>
